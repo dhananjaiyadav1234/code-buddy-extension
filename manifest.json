@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Code Buddy for LeetCode",
+  "version": "0.2.0",
+  "description": "A mentoring sidekick while solving LeetCode problems.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://leetcode.cn/*",
+    "https://code-buddy-backend-kfl0.onrender.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
